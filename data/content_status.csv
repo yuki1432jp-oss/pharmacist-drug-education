@@ -1,0 +1,6 @@
+content_id,content_type,title,drug_id,drug_group,owner,status,source_checked,last_checked_date,pharmacist_review,public_ready,notes
+DC-001,drug_card,ロキソプロフェン比較カード,001,NSAIDs,薬剤リサーチ担当,未着手,false,,未,false,初回サンプル候補
+CT-NSAIDs-001,comparison_table,NSAIDs比較表,,NSAIDs,類薬比較担当,未着手,false,,未,false,ロキソプロフェン・ジクロフェナク・セレコキシブ・アセトアミノフェンを比較予定
+AR-PPI-001,article,PPIとP-CABの違い,,PPI,薬理・作用機序解説担当,未着手,false,,未,false,薬効群記事候補
+VS-INTRO-001,video_script,まず覚える100薬 紹介動画,,全体,販売ページ・記事・動画台本担当,未着手,false,,未,false,販売導線用
+

@@ -1,0 +1,3 @@
+date,content_id,content_type,drug_id,change_type,summary,reason,source_id,updated_by,reviewed_by,next_action
+2026-07-07,repo-initial,repository,,initial_setup,教材制作リポジトリの初期構成を作成,初回セットアップ,,Codex,,薬剤師レビュー運用を開始
+

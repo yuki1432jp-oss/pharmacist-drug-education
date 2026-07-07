@@ -1,0 +1,5 @@
+source_id,drug_id,generic_name,source_type,source_title,source_url_or_location,checked_date,checked_by,key_points,revision_watch,status
+S-0001,,,,PMDA添付文書,,未確認,,各薬剤ごとに最新添付文書を確認する,,未着手
+S-0002,,,,インタビューフォーム,,未確認,,必要に応じて製薬企業公開資料を確認する,,未着手
+S-0003,,,,診療ガイドライン,,未確認,,薬効群ごとに関連ガイドラインを確認する,,未着手
+
